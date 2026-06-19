@@ -9,9 +9,9 @@ Actuellement en Master Data Science, je construis des pipelines end-to-end : de 
 
 | Projet | Description | Stack |
 |--------|-------------|-------|
-| [rag-finance-langchain](https://github.com/katia271299-cyber/rag-finance-langchain) | Système RAG pour la détection de fraude financière — LLM local, vectorisation FAISS, API FastAPI | LangChain · FAISS · Ollama · FastAPI · Streamlit |
-| [nlp-knowledge-graph-pipeline](https://github.com/katia271299-cyber/nlp-knowledge-graph-pipeline) | Pipeline NLP multi-flux RSS avec sortie en graphe de connaissances RDF | feedparser · spaCy · sumy · rdflib · NetworkX |
-| [cv-rdf-knowledge-graph](https://github.com/katia271299-cyber/cv-rdf-knowledge-graph) | Extraction automatique de CV en graphes RDF enrichis — ontologies schema.org/FOAF | spaCy · rdflib · NetworkX · Kaggle |
+| [rag-fraud-detection](https://github.com/katia271299-cyber/rag-fraud-detection) | Système RAG pour la détection de fraude financière — LLM local, vectorisation FAISS, API FastAPI | LangChain · FAISS · Ollama · FastAPI · Streamlit |
+| [nlp-knowledge-graph](https://github.com/katia271299-cyber/nlp-knowledge-graph) | Pipeline NLP multi-flux RSS avec sortie en graphe de connaissances RDF | feedparser · spaCy · sumy · rdflib · NetworkX |
+| [rdf-graph-extraction](https://github.com/katia271299-cyber/rdf-graph-extraction) | Extraction & visualisation de CV en graphes RDF — ontologies schema.org/FOAF | spaCy · rdflib · NetworkX · Kaggle |
 | [data-quality-anomaly-detection](https://github.com/katia271299-cyber/data-quality-anomaly-detection) | Pipeline data quality sur NYC Taxi Trips — détection et correction d'anomalies | Python · Pandas · ydata-profiling |
 
 ---
